@@ -1,0 +1,7 @@
+{
+  "model": "Transformer",
+  "f1_score": 0.7368,
+  "mcc": 0.5347,
+  "first_alarm": "2020-03-11",
+  "days_before_bottom": 12
+}
