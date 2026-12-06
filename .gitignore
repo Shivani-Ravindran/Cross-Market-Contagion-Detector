@@ -9,6 +9,7 @@ venv/
 .venv/
 .env.*
 .env
+.vscode/
 
 # Testing cache
 .pytest_cache/
@@ -21,9 +22,6 @@ yarn-error.log*
 
 # macOS
 .DS_Store
-
-# VSCode
-.vscode/
 
 sessions.db
 *.db
